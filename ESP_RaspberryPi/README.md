@@ -190,7 +190,108 @@ Each project should be evaluated according to:
 - Modification and manufacturing permissions.
 
 ---
+---
 
+# 10. Verified ESP32 PCB Hardware Projects
+
+This section contains selected ESP32 hardware projects with original electronic design files.
+
+## Project 01 - ESP32 8-Channel Relay Controller
+
+Source: https://github.com/pasachan/ESP-32-RELAY-CONTROLLER
+
+- Controller: ESP32-WROOM-32D
+- Relay Outputs: 8 independent SPDT relays
+- Communication: Wi-Fi, Bluetooth and RS485
+- RS485 IC: MAX3485
+- Power: 12V input, 5V and 3.3V regulators
+- Connectors: Screw terminals
+- EDA: KiCad 10
+- Schematic: Available
+- Editable PCB: Available
+- Gerber and Drill: Available
+- BOM: Available
+- Pick-and-Place: Available
+- License: CERN-OHL-P-2.0
+- Manufacturing: Revision 1 manufactured
+
+Evaluation: Excellent reference for relay control and distributed automation.
+
+## Project 02 - ESP32 4-Channel Relay Board
+
+Source: https://github.com/leomanangka/esp32-4-channel-relays
+
+- Controller: ESP32-WROOM-32
+- Relay Outputs: 4 independent 5V relays
+- USB: Type-C
+- Connectors: Terminal blocks
+- EDA: KiCad
+- Schematic: Available
+- Editable PCB: Available
+- Gerber: Mentioned in project documentation
+- License: CERN-OHL-P-2.0
+
+Evaluation: Useful for studying compact relay PCB design.
+
+## Project 03 - ESP32 IoT Monitoring and Control Board
+
+Source: https://github.com/Habib-creater/ESP32-IoT-Monitoring-Control-Board
+
+- Controller: ESP32-WROOM-32D
+- Sensor: Si7021 temperature and humidity
+- Relay Output: Available
+- USB: Type-C
+- Expansion: Qwiic / I2C
+- PCB: 4 layers
+- EDA: KiCad
+- Schematic: Available
+- Editable PCB: Available
+- Gerber and Drill: Available
+- BOM: Available
+- Pick-and-Place: Available
+
+Evaluation: Useful for studying multi-function IoT hardware design.
+
+## Project 04 - Tsumikoro ESP32 RS485 Bridge
+
+Source: https://github.com/theatrus/tsumikoro
+
+- Controller: ESP32-S3-MINI-1
+- Communication: RS485
+- PCB: 4 layers
+- EDA: KiCad
+- Schematic: Available
+- Editable PCB: Available
+- BOM: Available
+- License: CERN-OHL-P-2.0
+
+Evaluation: Useful for studying industrial communication interfaces.
+
+## Project 05 - ESP32-C3 Smart Relay Controller
+
+Source: https://github.com/X-zeed/UTAC-PCB
+
+- Controller: ESP32-C3 SuperMini
+- Relay Outputs: 4
+- EDA: KiCad
+- Editable PCB: Available
+- Gerber: Available
+- License: CERN-OHL-P-2.0
+
+Evaluation: Useful for modular controller design using ready-made ESP32 modules.
+
+---
+
+## Important Engineering Notes
+
+1. These projects are reference designs, not certified industrial products.
+2. Check the original license before modifying or manufacturing any design.
+3. Verify electrical specifications and PCB design rules before manufacturing.
+4. Review isolation, creepage, clearance and enclosure requirements for relay boards.
+5. Native KiCad files are not directly editable in Proteus 8.
+6. Verify all manufacturing files against the actual PCB revision.
+
+**Collection Goal:** Study professional ESP32 hardware designs and develop custom modular electronic controllers.
 **Library Purpose:**
 
 To study, develop and integrate modular embedded systems using Raspberry Pi, ESP32 and custom electronic hardware designs.
